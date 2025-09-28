@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Alignbox Chat UI</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="chat-container">
+    <header class="chat-header">
+      <div class="left">
+        <div class="avatar">G</div>
+        <div class="meta">
+          <div class="title">Gangstar Group</div>
+          <div class="subtitle">Online</div>
+        </div>
+      </div>
+    </header>
+
+    <main id="messages" class="messages"></main>
+
+    <div class="composer">
+      <input id="messageInput" type="text" placeholder="Type a message..." autocomplete="off" />
+      <button id="sendBtn">Send</button>
+    </div>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
