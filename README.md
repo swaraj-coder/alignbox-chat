@@ -1,7 +1,7 @@
 # Alignbox Chat UI (Alignbox Assignment)
 
 ## What this is
-This is a small chat UI project (frontend + Node.js + Socket.IO + MySQL) prepared for the Alignbox internship assignment. The Figma reference was provided by the task owner.
+This is a small chat UI project (frontend + Node.js + Socket.IO + MySQL) prepared for the Alignbox internship assignment. 
 
 ## Structure
 alignbox-chat/
